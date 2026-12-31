@@ -2,23 +2,20 @@
     "private": true,
     "scripts": {
         "dev": "npm run development",
-        "development": "mix",
-        "watch": "mix watch",
-        "watch-poll": "mix watch -- --watch-options-poll=1000",
-        "hot": "mix watch --hot",
+        "development": "rsbuild build --mode development --no-env",
+        "watch": "rsbuild build --mode development --watch --no-env",
+        "watch-poll": "rsbuild build --mode development --watch --no-env",
+        "hot": "rsbuild dev --no-env",
         "prod": "npm run production",
-        "production": "mix --production"
+        "production": "rsbuild build --mode production --no-env"
     },
     "devDependencies": {
+        "@rsbuild/core": "2.4.0",
+        "@rsbuild/plugin-sass": "2.1.1",
         "axios": "^0.21",
         "bootstrap": "^4.0.0",
         "jquery": "^3.2",
-        "laravel-mix": "^6.0.6",
         "lodash": "^4.17.19",
-        "popper.js": "^1.12",
-        "postcss": "^8.1.14",
-        "resolve-url-loader": "^3.1.2",
-        "sass": "^1.15.2",
-        "sass-loader": "^8.0.0"
+        "popper.js": "^1.12"
     }
 }
